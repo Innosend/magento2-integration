@@ -1,5 +1,7 @@
 # Innosend Integration Module for Magento 2
 
+[![Latest Version on Packagist](https://img.shields.io/packagist/v/innosend/magento2-integration.svg)](https://packagist.org/packages/innosend/magento2-integration)
+
 This is the core integration module for Innosend in Magento 2. It provides the API client and configuration management used by other Innosend modules.
 
 ## Installation
